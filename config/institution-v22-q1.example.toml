@@ -1,0 +1,88 @@
+[project]
+name = "fund_holdings"
+schema_version = "2.1.0"
+
+[release]
+comparison_baseline = "2022-12-31"
+published_period_start = "2023-03-31"
+max_period_end = "2026-03-31"
+max_period_label = "2026Q1"
+published_period_ends = [
+  "2023-03-31",
+  "2023-06-30",
+  "2023-09-30",
+  "2023-12-31",
+  "2024-03-31",
+  "2024-06-30",
+  "2024-09-30",
+  "2024-12-31",
+  "2025-03-31",
+  "2025-06-30",
+  "2025-09-30",
+  "2025-12-31",
+  "2026-03-31",
+]
+
+[source]
+legacy_snapshot_table = "research.fund_holding_snapshot_ready"
+legacy_read_only = true
+
+[paths]
+legacy_db = "./data/warehouse/holdings.duckdb"
+market_cache = "./data/market_cache"
+output_dir = "./data"
+output_db = "./data/holdings_q1_v2.duckdb"
+report_dir = "./data/reports"
+export_dir = "./data/exports"
+web_dist_path = "./data/web-dist"
+web_dist_fallback_path = "../fund_holdings/web/dist"
+runtime_dir = "./data/runtime_institution_v22"
+run_lock = "./data/runtime_institution_v22/fund_holdings.lock"
+jobs_dir = "./data/runtime_institution_v22/jobs"
+
+[runtime]
+heartbeat_seconds = 15
+
+[server]
+host = "127.0.0.1"
+port = 8765
+
+[institution]
+enabled = true
+schema_version = "2.2.0"
+release_status = "NOT_BUILT"
+formal_max_period_end = "2026-03-31"
+comparison_baseline = "2022-12-31"
+count_unit_default = "manager"
+base_sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+
+[institution.paths]
+base_db = "./data/holdings_q1_v2.duckdb"
+output_db = "./data/holdings_institution_v22_q1.duckdb"
+candidate_dir = "./data/candidates/institution_v22"
+raw_dir = "./data/institutions/raw"
+normalized_dir = "./data/institutions/normalized"
+reference_dir = "./data/reference"
+report_dir = "./data/institution-reports"
+export_dir = "./data/institution-exports"
+runtime_dir = "./data/runtime_institution_v22"
+
+[institution.sources]
+public_fund_authority = "v21_product_disclosure"
+company_holder_primary = "tushare"
+company_holder_crosscheck = "rqdata"
+private_registry = "amac_identity_only"
+employee_plan_identity = "listed_company_announcement"
+f10_role = "conflict_reconciliation_only"
+
+[institution.quality]
+fuzzy_publish_allowed = false
+unknown_contributes_to_rollups = false
+top10_disappearance_is_exit = false
+employee_internal_is_external = false
+private_equity_is_active_secondary_market = false
+
+[institution.runtime]
+duckdb_memory_limit = "16GB"
+duckdb_threads = 4
+duckdb_max_temp_directory_size = "64GB"

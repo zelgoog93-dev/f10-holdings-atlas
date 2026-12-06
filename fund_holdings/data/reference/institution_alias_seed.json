@@ -1,0 +1,35 @@
+[
+  {
+    "alias": "香港中央结算有限公司",
+    "canonical_name": "香港中央结算有限公司",
+    "subtype": "REGISTRATION_ACCOUNT",
+    "vehicle_id": "",
+    "role": "NOMINEE",
+    "party_name": "香港中央结算有限公司",
+    "effective_from": "2022-12-31",
+    "effective_to": "2026-03-31",
+    "evidence_source": "contract_v2_2_seed"
+  },
+  {
+    "alias": "香港中央结算（代理人）有限公司",
+    "canonical_name": "香港中央结算(代理人)有限公司",
+    "subtype": "NOMINEE",
+    "vehicle_id": "",
+    "role": "NOMINEE",
+    "party_name": "香港中央结算(代理人)有限公司",
+    "effective_from": "2022-12-31",
+    "effective_to": "2026-03-31",
+    "evidence_source": "contract_v2_2_seed"
+  },
+  {
+    "alias": "中国证券登记结算有限责任公司",
+    "canonical_name": "中国证券登记结算有限责任公司",
+    "subtype": "REGISTRATION_ACCOUNT",
+    "vehicle_id": "",
+    "role": "NOMINEE",
+    "party_name": "中国证券登记结算有限责任公司",
+    "effective_from": "2022-12-31",
+    "effective_to": "2026-03-31",
+    "evidence_source": "contract_v2_2_seed"
+  }
+]

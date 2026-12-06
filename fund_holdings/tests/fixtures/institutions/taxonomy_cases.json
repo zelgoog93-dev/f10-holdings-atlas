@@ -1,0 +1,208 @@
+{
+  "classification_cases": [
+    {
+      "id": "bank_custodied_public_fund",
+      "raw_name": "中国工商银行股份有限公司－华夏沪深300交易型开放式指数证券投资基金",
+      "as_of": "2026-03-31",
+      "identity_context": {
+        "public_fund_product_id": "V21-PRODUCT-0001",
+        "representative_share_code": "510300.SH"
+      },
+      "top_class": "PUBLIC_FUND",
+      "subtype": "INDEX_ETF_PUBLIC_FUND",
+      "confidence": "RULE_HIGH",
+      "flags": [true, false, false, false, true],
+      "required_roles": {
+        "CUSTODIAN": ["中国工商银行股份有限公司"]
+      },
+      "vehicle_id": "V21-PRODUCT-0001",
+      "manual_review_required": false
+    },
+    {
+      "id": "broker_managed_employee_plan",
+      "raw_name": "中信证券股份有限公司-示例科技股份有限公司第一期员工持股计划",
+      "as_of": "2026-03-31",
+      "identity_context": {
+        "issuer_identifier": "688001.SH",
+        "phase": "第一期",
+        "effective_from": "2025-01-01",
+        "effective_to": "2026-12-31"
+      },
+      "top_class": "EMPLOYEE_INTERNAL",
+      "subtype": "EMPLOYEE_STOCK_OWNERSHIP_PLAN",
+      "confidence": "RULE_HIGH",
+      "flags": [false, false, false, true, true],
+      "required_roles": {
+        "MANAGER": ["中信证券股份有限公司"],
+        "SPONSOR": ["688001.sh"]
+      },
+      "vehicle_id": "NONEMPTY",
+      "manual_review_required": false
+    },
+    {
+      "id": "co_managed_public_fund",
+      "raw_name": "示例价值混合型证券投资基金（管理人：甲基金管理有限公司、乙基金管理有限公司）",
+      "as_of": "2026-03-31",
+      "identity_context": {
+        "public_fund_product_id": "V21-PRODUCT-CO-MANAGED"
+      },
+      "top_class": "PUBLIC_FUND",
+      "subtype": "ACTIVE_PUBLIC_FUND",
+      "confidence": "RULE_HIGH",
+      "flags": [true, false, true, false, true],
+      "required_roles": {
+        "MANAGER": ["甲基金管理有限公司", "乙基金管理有限公司"]
+      },
+      "vehicle_id": "V21-PRODUCT-CO-MANAGED",
+      "manual_review_required": false
+    },
+    {
+      "id": "national_social_security",
+      "raw_name": "全国社保基金一一四组合",
+      "as_of": "2026-03-31",
+      "top_class": "SOCIAL_PENSION",
+      "subtype": "NATIONAL_SOCIAL_SECURITY_PORTFOLIO",
+      "confidence": "RULE_HIGH",
+      "flags": [true, true, false, false, true],
+      "required_roles": {
+        "BENEFICIAL_OWNER": ["全国社会保障基金理事会"]
+      },
+      "vehicle_id": "NONEMPTY",
+      "manual_review_required": false
+    },
+    {
+      "id": "basic_pension",
+      "raw_name": "基本养老保险基金一一四组合",
+      "as_of": "2026-03-31",
+      "top_class": "SOCIAL_PENSION",
+      "subtype": "BASIC_PENSION_PORTFOLIO",
+      "confidence": "RULE_HIGH",
+      "flags": [true, true, false, false, true],
+      "required_roles": {
+        "BENEFICIAL_OWNER": ["基本养老保险基金"]
+      },
+      "vehicle_id": "NONEMPTY",
+      "manual_review_required": false
+    },
+    {
+      "id": "insurance_own_funds",
+      "raw_name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+      "as_of": "2026-03-31",
+      "identity_context": {
+        "legal_issuer": "中国人寿保险股份有限公司",
+        "account_identifier": "传统-普通保险产品-005L-CT001沪"
+      },
+      "top_class": "BANK_INSURANCE",
+      "subtype": "INSURANCE_OWN_FUNDS_ACCOUNT",
+      "confidence": "RULE_HIGH",
+      "flags": [true, true, false, false, true],
+      "required_roles": {
+        "BENEFICIAL_OWNER": ["中国人寿保险股份有限公司"]
+      },
+      "vehicle_id": "NONEMPTY",
+      "manual_review_required": false
+    },
+    {
+      "id": "insurance_am_unknown_capital",
+      "raw_name": "太平资产管理有限公司-稳健保险资产管理产品",
+      "as_of": "2026-03-31",
+      "identity_context": {
+        "legal_issuer": "太平资产管理有限公司",
+        "account_identifier": "稳健保险资产管理产品"
+      },
+      "top_class": "BANK_INSURANCE",
+      "subtype": "INSURANCE_AM_THIRD_PARTY_OR_UNKNOWN_CAPITAL",
+      "confidence": "RULE_HIGH",
+      "flags": [true, false, false, false, true],
+      "required_roles": {
+        "MANAGER": ["太平资产管理有限公司"]
+      },
+      "vehicle_id": "NONEMPTY",
+      "manual_review_required": false
+    },
+    {
+      "id": "private_securities_requires_registry",
+      "raw_name": "上海星辰私募证券投资基金",
+      "as_of": "2026-03-31",
+      "top_class": "PRIVATE_FUND",
+      "subtype": "PRIVATE_SECURITIES_FUND",
+      "confidence": "RULE_HIGH",
+      "flags": [true, false, true, false, true],
+      "required_roles": {},
+      "vehicle_id": null,
+      "manual_review_required": true
+    },
+    {
+      "id": "private_equity_requires_registry",
+      "raw_name": "上海星辰私募股权投资基金",
+      "as_of": "2026-03-31",
+      "top_class": "PRIVATE_FUND",
+      "subtype": "PRIVATE_EQUITY_FUND",
+      "confidence": "RULE_HIGH",
+      "flags": [true, false, false, false, true],
+      "required_roles": {},
+      "vehicle_id": null,
+      "manual_review_required": true
+    },
+    {
+      "id": "nominee_registration_account",
+      "raw_name": "香港中央结算有限公司",
+      "as_of": "2026-03-31",
+      "top_class": "NOMINEE_CHANNEL",
+      "subtype": "REGISTRATION_ACCOUNT",
+      "confidence": "EXACT_ALIAS",
+      "flags": [false, false, false, false, false],
+      "required_roles": {
+        "NOMINEE": ["香港中央结算有限公司"]
+      },
+      "vehicle_id": null,
+      "manual_review_required": false
+    },
+    {
+      "id": "unknown_holder",
+      "raw_name": "上海星辰商务咨询中心",
+      "as_of": "2026-03-31",
+      "top_class": "UNCLASSIFIED",
+      "subtype": "UNKNOWN",
+      "confidence": "UNCLASSIFIED",
+      "flags": [false, false, false, false, false],
+      "required_roles": {},
+      "vehicle_id": null,
+      "manual_review_required": true
+    }
+  ],
+  "truth_table": {
+    "ACTIVE_PUBLIC_FUND": [true, false, true, false, true],
+    "INDEX_ETF_PUBLIC_FUND": [true, false, false, false, true],
+    "OTHER_PUBLIC_FUND": [true, false, false, false, true],
+    "NATIONAL_SOCIAL_SECURITY_PORTFOLIO": [true, true, false, false, true],
+    "BASIC_PENSION_PORTFOLIO": [true, true, false, false, true],
+    "ENTERPRISE_ANNUITY": [true, true, false, false, true],
+    "OCCUPATIONAL_ANNUITY": [true, true, false, false, true],
+    "PENSION_PRODUCT": [true, true, false, false, true],
+    "BANK_WEALTH_MANAGEMENT_PRODUCT": [true, false, false, false, true],
+    "BANK_PROPRIETARY_OR_STRATEGIC_ACCOUNT": [true, false, false, false, true],
+    "INSURANCE_OWN_FUNDS_ACCOUNT": [true, true, false, false, true],
+    "INSURANCE_AM_VERIFIED_INSURANCE_CAPITAL": [true, true, false, false, true],
+    "INSURANCE_AM_THIRD_PARTY_OR_UNKNOWN_CAPITAL": [true, false, false, false, true],
+    "PRIVATE_SECURITIES_FUND": [true, false, true, false, true],
+    "PRIVATE_SECURITIES_FOF": [true, false, false, false, true],
+    "PRIVATE_EQUITY_FUND": [true, false, false, false, true],
+    "VENTURE_CAPITAL_FUND": [true, false, false, false, true],
+    "ACTIVE_BROKER_ASSET_MANAGEMENT_PLAN": [true, false, true, false, true],
+    "BROKER_ASSET_MANAGEMENT_PLAN": [true, false, false, false, true],
+    "ACTIVE_FUND_SEGREGATED_ACCOUNT": [true, false, true, false, true],
+    "FUND_SEGREGATED_ACCOUNT": [true, false, false, false, true],
+    "TRUST_PLAN": [true, false, false, false, true],
+    "QFII_RQFII": [true, false, false, false, true],
+    "SOVEREIGN_STATE_INVESTMENT_INSTITUTION": [true, true, false, false, true],
+    "EMPLOYEE_STOCK_OWNERSHIP_PLAN": [false, false, false, true, true],
+    "EQUITY_INCENTIVE_ACCOUNT": [false, false, false, true, true],
+    "REPURCHASE_OR_OTHER_INTERNAL_ACCOUNT": [false, false, false, true, true],
+    "CUSTODIAN": [false, false, false, false, false],
+    "TRUSTEE": [false, false, false, false, false],
+    "NOMINEE": [false, false, false, false, false],
+    "REGISTRATION_ACCOUNT": [false, false, false, false, false],
+    "UNKNOWN": [false, false, false, false, false]
+  }
+}

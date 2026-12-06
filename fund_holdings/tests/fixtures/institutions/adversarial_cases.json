@@ -1,0 +1,19 @@
+{
+  "case_ids": [
+    "public_authority_identity_and_amounts",
+    "company_scope_is_not_economic_action",
+    "noncomparable_scope_is_fail_closed",
+    "total_float_and_public_company_rows_are_evidence_only",
+    "manager_and_vehicle_grains_are_distinct",
+    "unknown_custodian_nominee_are_excluded",
+    "query_inputs_are_parameterized",
+    "base_hash_and_atomic_publication"
+  ],
+  "contract_invariants": {
+    "economic_position_key": ["report_period_end", "stock_code", "vehicle_id"],
+    "public_source_authority": "V21_PRODUCT_DISCLOSURE",
+    "company_source_authority": "COMPANY_HOLDER_OBSERVATION",
+    "scope_events": ["ENTERED_TOP10", "CONTINUED_TOP10", "EXITED_TOP10", "SCOPE_NOT_COMPARABLE"],
+    "economic_actions": ["NEW", "ADD", "REDUCE", "FLAT", "EXIT", "UNKNOWN"]
+  }
+}

@@ -1,0 +1,62 @@
+[project]
+name = "fund_holdings"
+schema_version = "2.1.0"
+
+[release]
+comparison_baseline = "2022-12-31"
+published_period_start = "2023-03-31"
+max_period_end = "2026-09-30"
+max_period_label = "2026Q3"
+release_status = "QUARTERLY_COMPLETE"
+published_period_ends = [
+  "2023-03-31",
+  "2023-06-30",
+  "2023-09-30",
+  "2023-12-31",
+  "2024-03-31",
+  "2024-06-30",
+  "2024-09-30",
+  "2024-12-31",
+  "2025-03-31",
+  "2025-06-30",
+  "2025-09-30",
+  "2025-12-31",
+  "2026-03-31",
+  "2026-06-30",
+  "2026-09-30",
+]
+full_disclosure_period_ends = [
+  "2022-12-31",
+  "2023-06-30",
+  "2023-12-31",
+  "2024-06-30",
+  "2024-12-31",
+  "2025-06-30",
+  "2025-12-31",
+]
+
+[source]
+legacy_snapshot_table = "research.fund_holding_snapshot_ready"
+legacy_read_only = true
+supplemental_snapshot = "./data/q3_20260930/snapshot.parquet"
+supplemental_coverage = "./data/q3_20260930/coverage.parquet"
+
+[paths]
+legacy_db = "./data/warehouse/holdings.duckdb"
+market_cache = "./data/q3_20260930/market_cache"
+output_dir = "./data"
+output_db = "./data/holdings_q3_provisional.duckdb"
+report_dir = "./data/reports_q3"
+export_dir = "./data/exports_q3"
+web_dist_path = "./data/web-dist"
+web_dist_fallback_path = "../fund_holdings/web/dist"
+runtime_dir = "./data/runtime_q3"
+run_lock = "./data/runtime_q3/fund_holdings.lock"
+jobs_dir = "./data/runtime_q3/jobs"
+
+[runtime]
+heartbeat_seconds = 15
+
+[server]
+host = "127.0.0.1"
+port = 8766

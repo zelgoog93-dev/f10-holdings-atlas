@@ -1,0 +1,241 @@
+{
+  "published_periods": [
+    "2023-03-31",
+    "2023-06-30",
+    "2023-09-30",
+    "2023-12-31",
+    "2024-03-31",
+    "2024-06-30",
+    "2024-09-30",
+    "2024-12-31",
+    "2025-03-31",
+    "2025-06-30",
+    "2025-09-30",
+    "2025-12-31",
+    "2026-03-31"
+  ],
+  "quality": {
+    "f10_verification_status": "summary_only_no_detail",
+    "holding_quality_grade": "B",
+    "valuation_quality_grade": "C",
+    "analysis_ready_grade": "C",
+    "holding_quality_reason": "holding evidence is internally consistent",
+    "quality_grade": "C"
+  },
+  "period_rows": [
+    {
+      "report_period_end": "2024-09-30",
+      "previous_quarter_period_end": null,
+      "same_quarter_previous_year_period_end": null,
+      "holder_product_count": 4,
+      "holder_product_count_qoq_delta": null,
+      "holder_product_count_yoy_delta": null,
+      "net_observed_capital_flow_qfq": 100.0,
+      "net_observed_capital_flow_qfq_qoq_delta": null,
+      "net_observed_capital_flow_qfq_yoy_delta": null,
+      "migration_count": 2,
+      "migration_count_qoq_delta": null,
+      "migration_count_yoy_delta": null,
+      "breadth_denominator": 0,
+      "amount_denominator": 0,
+      "migration_denominator": 0,
+      "breadth_strength": null,
+      "amount_strength": null,
+      "migration_strength": null,
+      "report_period_price_trade_date": "2024-09-30",
+      "qfq_anchor_date": "2026-03-31"
+    },
+    {
+      "report_period_end": "2025-03-31",
+      "previous_quarter_period_end": null,
+      "same_quarter_previous_year_period_end": null,
+      "holder_product_count": 4,
+      "holder_product_count_qoq_delta": null,
+      "holder_product_count_yoy_delta": null,
+      "net_observed_capital_flow_qfq": 100.0,
+      "net_observed_capital_flow_qfq_qoq_delta": null,
+      "net_observed_capital_flow_qfq_yoy_delta": null,
+      "migration_count": 2,
+      "migration_count_qoq_delta": null,
+      "migration_count_yoy_delta": null,
+      "breadth_strength": null,
+      "amount_strength": null,
+      "migration_strength": null,
+      "report_period_price_trade_date": "2025-03-28",
+      "qfq_anchor_date": "2026-03-31"
+    },
+    {
+      "report_period_end": "2025-06-30",
+      "previous_quarter_period_end": "2025-03-31",
+      "same_quarter_previous_year_period_end": null,
+      "holder_product_count": 5,
+      "holder_product_count_qoq_delta": 1,
+      "holder_product_count_yoy_delta": null,
+      "net_observed_capital_flow_qfq": 130.0,
+      "net_observed_capital_flow_qfq_qoq_delta": 30.0,
+      "net_observed_capital_flow_qfq_yoy_delta": null,
+      "migration_count": 3,
+      "migration_count_qoq_delta": 1,
+      "migration_count_yoy_delta": null,
+      "breadth_strength": 0.2,
+      "amount_strength": 0.3,
+      "migration_strength": 0.1,
+      "report_period_price_trade_date": "2025-06-30",
+      "qfq_anchor_date": "2026-03-31"
+    },
+    {
+      "report_period_end": "2025-09-30",
+      "previous_quarter_period_end": "2025-06-30",
+      "same_quarter_previous_year_period_end": "2024-09-30",
+      "holder_product_count": 5,
+      "holder_product_count_qoq_delta": 0,
+      "holder_product_count_yoy_delta": 1,
+      "net_observed_capital_flow_qfq": 120.0,
+      "net_observed_capital_flow_qfq_qoq_delta": -10.0,
+      "net_observed_capital_flow_qfq_yoy_delta": 20.0,
+      "migration_count": 3,
+      "migration_count_qoq_delta": 0,
+      "migration_count_yoy_delta": 1,
+      "breadth_strength": null,
+      "amount_strength": null,
+      "migration_strength": null,
+      "report_period_price_trade_date": "2025-09-30",
+      "qfq_anchor_date": "2026-03-31"
+    },
+    {
+      "report_period_end": "2026-03-31",
+      "previous_quarter_period_end": null,
+      "same_quarter_previous_year_period_end": "2025-03-31",
+      "holder_product_count": 7,
+      "holder_product_count_qoq_delta": null,
+      "holder_product_count_yoy_delta": 3,
+      "net_observed_capital_flow_qfq": 180.0,
+      "net_observed_capital_flow_qfq_qoq_delta": null,
+      "net_observed_capital_flow_qfq_yoy_delta": 80.0,
+      "migration_count": 4,
+      "migration_count_qoq_delta": null,
+      "migration_count_yoy_delta": 2,
+      "breadth_strength": 0.6,
+      "amount_strength": 0.4,
+      "migration_strength": -0.2,
+      "report_period_price_trade_date": "2026-03-31",
+      "qfq_anchor_date": "2026-03-31"
+    }
+  ],
+  "transition_rows": [
+    {
+      "action": "entered_top10",
+      "observed_capital_flow_qfq": null,
+      "strict_observed_amount": 0.0,
+      "amount_strength": null
+    },
+    {
+      "action": "exited_top10",
+      "observed_capital_flow_qfq": null,
+      "strict_observed_amount": 0.0,
+      "amount_strength": null
+    },
+    {
+      "action": "add",
+      "observed_capital_flow_qfq": 100.0,
+      "strict_observed_amount": 100.0,
+      "amount_strength": 0.5
+    },
+    {
+      "action": "reduce",
+      "observed_capital_flow_qfq": -40.0,
+      "strict_observed_amount": -40.0,
+      "amount_strength": -0.2
+    },
+    {
+      "action": "flat",
+      "observed_capital_flow_qfq": 0.0,
+      "strict_observed_amount": 0.0,
+      "amount_denominator": 0.0,
+      "amount_strength": null
+    }
+  ],
+  "industry_rows": [
+    {
+      "product_id": "product-1",
+      "stock_code": "600001.SH",
+      "industry_l2_name": "software",
+      "action": "add"
+    },
+    {
+      "product_id": "product-1",
+      "stock_code": "600002.SH",
+      "industry_l2_name": "software",
+      "action": "add"
+    },
+    {
+      "product_id": "product-2",
+      "stock_code": "600003.SH",
+      "industry_l2_name": "software",
+      "action": "add"
+    }
+  ],
+  "industry_expected": {
+    "software": {
+      "unique_product_count": 2,
+      "add_product_count": 2,
+      "reduce_product_count": 0,
+      "migration_strength": 0.0
+    }
+  },
+  "frontend_payload": {
+    "quadrant": {
+      "items": [
+        {
+          "stock_code": "600001.SH",
+          "stock_name": "Synthetic Stock",
+          "quality_grade": "C",
+          "holding_quality_grade": "B",
+          "valuation_quality_grade": "C",
+          "analysis_ready_grade": "C",
+          "verification_status": "summary_only_no_detail",
+          "holding_quality_reason": "holding evidence is internally consistent",
+          "f10_verification_status": "summary_only_no_detail",
+          "add_product_count": 4,
+          "reduce_product_count": 1,
+          "flat_product_count": 99,
+          "entered_top10_product_count": 2,
+          "exited_top10_product_count": 3,
+          "net_breadth_product": 3,
+          "gross_action_product": 5,
+          "net_observed_capital_flow_qfq": 100.0,
+          "gross_observed_capital_flow_qfq": 250.0,
+          "net_breadth_product_qoq_delta": 1,
+          "net_breadth_product_yoy_delta": 2,
+          "net_observed_capital_flow_qfq_qoq_delta": 30,
+          "net_observed_capital_flow_qfq_yoy_delta": 80,
+          "breadth_strength": 0.6,
+          "amount_strength": 0.4,
+          "migration_strength": -0.2
+        }
+      ]
+    },
+    "industry_quadrant": {
+      "items": [
+        {
+          "industry_l2_name": "Software",
+          "constituent_median_report_period_return_pct": 0.2,
+          "disclosed_value_weighted_report_period_return_pct": 0.25
+        },
+        {
+          "industry_l2_name": "Zero Weight",
+          "constituent_median_report_period_return_pct": 0.25,
+          "disclosed_value_weighted_report_period_return_pct": null
+        }
+      ]
+    },
+    "legacy_quadrant": {
+      "items": [
+        {
+          "stock_code": "600001.SH",
+          "quality_grade": "A"
+        }
+      ]
+    }
+  }
+}

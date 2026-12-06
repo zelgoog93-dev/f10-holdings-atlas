@@ -1,0 +1,52 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv*/
+venv/
+
+# Rust build artifacts
+rust/**/target/
+target/
+target_*/
+*.exe
+*.dll
+*.pdb
+*.d
+*.lock
+.rustc_info.json
+CACHEDIR.TAG
+
+# Frontend / Node artifacts
+node_modules/
+fund_holdings/web/node_modules/
+fund_holdings/web/dist/
+fund_holdings/web/test-results/
+fund_holdings/web/playwright-report/
+
+# Local runtime, secrets, and market/holdings data
+.env
+.env.*
+dev.local.toml
+config.prod.json
+/data/
+/config/data/
+/fund_holdings/data/*
+!/fund_holdings/data/reference/
+/fund_holdings/data/reference/*
+!/fund_holdings/data/reference/institution_alias_seed.json
+outputs/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.csv
+*.xlsx
+*.xls
+*.h5
+*.sqlite
+*.sqlite3
+*.log
